@@ -1,3 +1,4 @@
 HelloITI
 HelloGit
 Update HelloITI
+Update after using rm --cached HelloITI.txt
